@@ -1,0 +1,33 @@
+{
+ "n": 3486,
+ "name": "Water-Wise Garden Watering Calculator",
+ "function": "estimates watering for dry beds: litres per week, per plant and across the season",
+ "palette": "#22d3ee",
+ "layout": "bench",
+ "port": 34860,
+ "defaults": [
+  14.0,
+  2.5,
+  8.0,
+  5.0
+ ],
+ "result": [
+  266.0,
+  33.25,
+  19.0,
+  4.75
+ ],
+ "inputs": [
+  "Plants / pots",
+  "Litres per plant per week",
+  "Weeks",
+  "Rain offset (%)"
+ ],
+ "outputs": [
+  "Total litres",
+  "Litres per week",
+  "Litres per plant (season)",
+  "Average litres per day"
+ ],
+ "logo_svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 120 120\"><rect width=\"120\" height=\"120\" rx=\"26\" fill=\"#0b0f14\"/><path d=\"M60 12 #22d3ee78 40 92 56 92 76 A32 32 0 1 1 28 76 #22d3ee28 56 42 40 60 12Z\" fill=\"#22d3ee\"/></svg>"
+}
